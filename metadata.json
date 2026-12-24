@@ -1,0 +1,6 @@
+{
+  "name": "نجوم فريدة وفهد",
+  "description": "تطبيق عائلي سهل وسريع لمتابعة الثواب والعقاب والنقاط والنجوم لفريدة وفهد في الصلاة والأفعال الحلوة والطلب بأدب وسماع الكلام ومساعدة الأخ وتنظيف البيت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
